@@ -1,0 +1,50 @@
+[
+  {
+    "Player": {
+      "PlayerID": "64e97c3c-bdcb-49f8-86fb-10296192b314",
+      "Name": "teste",
+      "Surname": "teste",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 266,
+    "Timestamp": "2025-08-14T20:35:28.2284948-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "79335acb-8574-48c4-a6dd-44e49c2b7046",
+      "Name": "teste noite",
+      "Surname": "teste",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 234,
+    "Timestamp": "2025-08-14T20:32:55.487288-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "b434e1ea-ea63-42d1-bf58-aca9a916e4e5",
+      "Name": "kaua",
+      "Surname": "viana",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": true
+    },
+    "Score": 226,
+    "Timestamp": "2025-08-14T20:36:55.9663282-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "fa264623-0056-4dca-a2b4-0d6712a384ed",
+      "Name": "eu teste",
+      "Surname": "noite",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 134,
+    "Timestamp": "2025-08-14T20:34:19.5583793-03:00"
+  }
+]

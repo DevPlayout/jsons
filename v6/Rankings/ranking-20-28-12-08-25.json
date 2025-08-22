@@ -1,0 +1,26 @@
+[
+  {
+    "Player": {
+      "PlayerID": "7765cb58-3a18-4c5d-a74b-49ba22b2156d",
+      "Name": "rafael",
+      "Surname": "teste",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 324,
+    "Timestamp": "2025-08-12T20:48:44.0015837-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "a0dfff6a-7ba1-4465-ae15-b45c7c7e3159",
+      "Name": "Kaua",
+      "Surname": "Viana",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 222,
+    "Timestamp": "2025-08-12T20:35:59.0967401-03:00"
+  }
+]

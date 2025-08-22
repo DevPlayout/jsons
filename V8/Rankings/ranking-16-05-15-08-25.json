@@ -1,0 +1,614 @@
+[
+  {
+    "Player": {
+      "PlayerID": "5ecbad24-50b2-4195-9cc2-7c25541b9bd1",
+      "Name": "silas",
+      "Surname": "candido",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 334,
+    "Timestamp": "2025-08-15T16:32:35.0137461-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "53c47c40-5f3e-4649-a01b-94d0655afc26",
+      "Name": "pedro",
+      "Surname": "rangel",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 306,
+    "Timestamp": "2025-08-15T16:08:29.7012587-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "05c9ada2-1321-4820-b1ed-64d4478fd2af",
+      "Name": "eduardo",
+      "Surname": "sebastiao",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 306,
+    "Timestamp": "2025-08-15T16:52:59.0635452-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "fa2d7c8f-2524-477e-9382-9d5ad4a38e61",
+      "Name": "guilherme",
+      "Surname": "guimaraes",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 302,
+    "Timestamp": "2025-08-15T16:34:12.8517183-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "4c18cf7e-099a-4652-b1ac-a2fcec59fa9d",
+      "Name": "matheus",
+      "Surname": "santos",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 266,
+    "Timestamp": "2025-08-15T16:11:04.8918821-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "d95b2ea8-b852-4861-b490-e8e38481b7de",
+      "Name": "jean",
+      "Surname": "costa",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 250,
+    "Timestamp": "2025-08-15T16:12:58.8477499-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "ab85072f-84c0-4209-b8c5-3bd5d79bb80a",
+      "Name": "caio",
+      "Surname": "ramos",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 228,
+    "Timestamp": "2025-08-15T16:09:21.8532715-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "a24760e5-1ab6-4da2-bc74-20473b6b5490",
+      "Name": "thiago",
+      "Surname": "oliveira",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 228,
+    "Timestamp": "2025-08-15T16:28:43.6001915-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "905aac61-6593-4cbe-8123-0502a650792c",
+      "Name": "wislan",
+      "Surname": "barbosa",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 228,
+    "Timestamp": "2025-08-15T16:41:52.8927629-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "41aa9514-4a2f-495a-bb43-6cb6a8c70950",
+      "Name": "juliano",
+      "Surname": "maia",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 208,
+    "Timestamp": "2025-08-15T16:57:25.2779046-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "6861f7e5-6e0d-4f67-b520-1bc48241596a",
+      "Name": "ricardo",
+      "Surname": "teixeira",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 206,
+    "Timestamp": "2025-08-15T16:23:20.5155094-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "9dfa67a2-19a6-4c72-bd0b-f1cfa80c6648",
+      "Name": "beatriz",
+      "Surname": "carmona",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 204,
+    "Timestamp": "2025-08-15T16:24:08.8177618-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "5540d3ce-7b53-4ed8-b1b9-f845370723fc",
+      "Name": "kaicki",
+      "Surname": "castro",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 202,
+    "Timestamp": "2025-08-15T16:41:05.9738056-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "37a37117-c279-4eff-962d-7ce84c16242f",
+      "Name": "ivanyldo",
+      "Surname": "cardoso",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 192,
+    "Timestamp": "2025-08-15T16:47:22.9949457-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "9609aaea-c50e-4dec-947f-681ff8dccb9c",
+      "Name": "clara",
+      "Surname": "matheus",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 174,
+    "Timestamp": "2025-08-15T16:25:04.271752-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "84702ca0-f129-4550-b6d7-1451b0bae118",
+      "Name": "lucas",
+      "Surname": "tardi",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 170,
+    "Timestamp": "2025-08-15T16:15:09.4717042-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "54138531-f88b-4ba8-a8e9-1efcb66999d2",
+      "Name": "aldo",
+      "Surname": "lorenzo",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 166,
+    "Timestamp": "2025-08-15T16:29:51.77084-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "db185269-9bcd-4a20-8fcc-dce1bdee0651",
+      "Name": "fabricio",
+      "Surname": "jesus",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 166,
+    "Timestamp": "2025-08-15T16:36:07.3905756-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "21ca32a4-a099-4f7f-a1d9-d0d70b0e5478",
+      "Name": "pedro",
+      "Surname": "henrique",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 150,
+    "Timestamp": "2025-08-15T16:10:14.3888001-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "d7ac5382-1035-49fe-8b3a-f4af689ecd0f",
+      "Name": "gabriel",
+      "Surname": "gaspar",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 150,
+    "Timestamp": "2025-08-15T16:25:56.1905876-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "dbb8e646-0edd-480c-946d-514c9dfcaad8",
+      "Name": "kaicki",
+      "Surname": "castro",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 150,
+    "Timestamp": "2025-08-15T16:38:56.6997056-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "d2862537-86a0-4fed-a17b-ddacf08142b4",
+      "Name": "patrick",
+      "Surname": "carvalho",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 150,
+    "Timestamp": "2025-08-15T16:49:41.1857534-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "0542f33b-ab57-413b-a4db-8af45e5d4df7",
+      "Name": "derick",
+      "Surname": "machado",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 150,
+    "Timestamp": "2025-08-15T16:54:31.569166-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "f4424ac8-e771-4981-9bef-544fe2a6bb92",
+      "Name": "davi",
+      "Surname": "rodrigues",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 134,
+    "Timestamp": "2025-08-15T16:26:52.4607492-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "73729f87-1f54-436b-85ec-fcecbac0f0f5",
+      "Name": "cauan",
+      "Surname": "araujo",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 134,
+    "Timestamp": "2025-08-15T16:45:26.0556891-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "c3076dcc-e141-4ecb-a9d1-f0f5002a0a14",
+      "Name": "tiago",
+      "Surname": "santos",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 128,
+    "Timestamp": "2025-08-15T16:16:26.926613-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "0e7ea59b-5726-4f18-9ecf-aa691d1691f0",
+      "Name": "leticia",
+      "Surname": "freire",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 128,
+    "Timestamp": "2025-08-15T16:27:47.480818-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "fe654477-3fb6-4a71-be6d-306d50b36dea",
+      "Name": "nilton",
+      "Surname": "junio",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 128,
+    "Timestamp": "2025-08-15T16:30:38.1905521-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "6820b27b-7800-4add-b30f-e0b1eea68168",
+      "Name": "michel",
+      "Surname": "gentil",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 128,
+    "Timestamp": "2025-08-15T16:37:01.7442117-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "8ac2c848-01d4-4aad-bc4f-fdd672cbee5b",
+      "Name": "joao",
+      "Surname": "barcellos",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 128,
+    "Timestamp": "2025-08-15T16:58:25.6152162-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "2994fddf-0e98-4433-abef-64379926bfc1",
+      "Name": "marcely",
+      "Surname": "souza",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 126,
+    "Timestamp": "2025-08-15T16:40:03.937244-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "9d585ea7-47b7-45f6-8541-aecf8be281d1",
+      "Name": "cassia",
+      "Surname": "diniz",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 108,
+    "Timestamp": "2025-08-15T16:19:10.3521508-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "acb6ff81-0544-44cc-abd5-c49fd1173d34",
+      "Name": "camila",
+      "Surname": "souza",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 100,
+    "Timestamp": "2025-08-15T16:37:52.463636-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "7fdb6da7-50f7-4a78-8847-42803a479c9c",
+      "Name": "amanda",
+      "Surname": "araujo",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 100,
+    "Timestamp": "2025-08-15T16:52:00.8098638-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "20d8abbc-91cc-4b7f-a4b0-7aba7f5ffd77",
+      "Name": "bianca",
+      "Surname": "bravo",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 92,
+    "Timestamp": "2025-08-15T16:20:27.8726714-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "96376e24-4240-4810-9916-300216de262f",
+      "Name": "nicolas",
+      "Surname": "lima",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 92,
+    "Timestamp": "2025-08-15T16:31:38.409392-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "66d2afbf-1d4d-41ab-a9f6-e7f1d7228613",
+      "Name": "willyam",
+      "Surname": "eduardo",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 92,
+    "Timestamp": "2025-08-15T16:33:26.432775-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "c7ca8427-ea70-429c-b2f0-cedc6ed93a62",
+      "Name": "sophi",
+      "Surname": "ferreira",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 72,
+    "Timestamp": "2025-08-15T16:07:21.613749-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "ef940e4d-d059-480a-9798-b96d35c2dbcd",
+      "Name": "mario",
+      "Surname": "barbosa",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 72,
+    "Timestamp": "2025-08-15T16:44:20.6518237-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "b8412765-1903-48fd-87d7-ec1ed1dff70d",
+      "Name": "Atila",
+      "Surname": "Andrade",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:06:15.6930444-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "e8169fbf-45a2-4eca-91a9-3d19a78a4af2",
+      "Name": "lenita",
+      "Surname": "ferreira",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:18:03.914779-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "27e9800d-c233-42b4-b413-d9bfb6ef0c2c",
+      "Name": "pedro",
+      "Surname": "lucas",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:21:29.3600548-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "b1262ae9-60b2-428f-b565-f023a121a095",
+      "Name": "guilherme",
+      "Surname": "bruce",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:22:31.7469042-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "4b2a9e25-2242-42bb-bb99-822f2b04e899",
+      "Name": "leonardo",
+      "Surname": "guimaraes",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:35:04.1376424-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "788c7b7d-440b-473b-bdd0-ab634a14d11b",
+      "Name": "davi",
+      "Surname": "ibrahim",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:42:41.6130314-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "e5169ccb-0357-447f-8b71-d1f880936d99",
+      "Name": "davi",
+      "Surname": "arnoud",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:43:31.282744-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "c603a271-5e50-4321-aaa0-97f4e8128c5b",
+      "Name": "naryson",
+      "Surname": "fernando",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:46:23.6585809-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "7b030e8e-ed8f-491c-a651-5c245e0c1538",
+      "Name": "gustavo",
+      "Surname": "ferraz",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:48:35.8823809-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "a3f84b6c-3346-4dba-a2eb-ff805ec648e1",
+      "Name": "breno",
+      "Surname": "almeida",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:50:31.7385719-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "a1e25aa5-8cb2-46a0-97b9-bac6ed2484ce",
+      "Name": "nubia",
+      "Surname": "silles",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:55:31.4052868-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "ae4a29d7-e8fb-4df7-ab8d-41766315f0d4",
+      "Name": "victor hugo",
+      "Surname": "gualberto",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": false
+    },
+    "Score": 50,
+    "Timestamp": "2025-08-15T16:59:18.3671441-03:00"
+  }
+]

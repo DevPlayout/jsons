@@ -1,0 +1,14 @@
+[
+  {
+    "Player": {
+      "PlayerID": "6115a677-7dd5-4fc8-a519-6584f3a7c071",
+      "Name": "eu",
+      "Surname": "teste",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 376,
+    "Timestamp": "2025-08-12T21:27:45.2316565-03:00"
+  }
+]

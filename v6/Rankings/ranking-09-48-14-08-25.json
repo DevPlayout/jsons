@@ -1,0 +1,98 @@
+[
+  {
+    "Player": {
+      "PlayerID": "8b3f12a9-a021-4776-bb04-390a5e24060f",
+      "Name": "teste",
+      "Surname": "tes",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 200,
+    "Timestamp": "2025-08-14T10:10:52.3335624-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "626a0f04-ae24-4df7-a986-8c65746f7ff2",
+      "Name": "tests",
+      "Surname": "3",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 152,
+    "Timestamp": "2025-08-14T10:13:44.1435726-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "2f5b3392-d7bf-43f7-a6da-ac04b6a71d90",
+      "Name": "teste",
+      "Surname": "tes",
+      "IsVIP": false,
+      "HasArquiba": true,
+      "HasLance": true
+    },
+    "Score": 148,
+    "Timestamp": "2025-08-14T10:07:14.6391258-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "4b311221-407e-4655-9dfe-e8c038683d6d",
+      "Name": "teste",
+      "Surname": "forte",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 124,
+    "Timestamp": "2025-08-14T10:14:42.1455492-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "dff40fdf-85fa-4db3-9ef3-8d62114df1c2",
+      "Name": "rafael",
+      "Surname": "teste",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 76,
+    "Timestamp": "2025-08-14T10:06:18.3851273-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "e2116821-36ab-489f-b4f1-eeac680b782b",
+      "Name": "tsste",
+      "Surname": "te.",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 76,
+    "Timestamp": "2025-08-14T10:08:15.3245607-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "58e0bf24-b829-46be-8b4f-8b22a8cd7812",
+      "Name": "eu",
+      "Surname": "teste",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 58,
+    "Timestamp": "2025-08-14T10:12:43.2398864-03:00"
+  },
+  {
+    "Player": {
+      "PlayerID": "ce2a4261-421f-4adf-8ab9-0454ba8ca47f",
+      "Name": "teste",
+      "Surname": "tse",
+      "IsVIP": false,
+      "HasArquiba": false,
+      "HasLance": false
+    },
+    "Score": 42,
+    "Timestamp": "2025-08-14T10:11:49.0207-03:00"
+  }
+]
